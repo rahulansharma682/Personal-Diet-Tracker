@@ -107,13 +107,13 @@ lib/
 
 ## Pre-loaded Ingredients
 
-The app comes with 24 common ingredients including:
-- Proteins: Chicken breast, eggs, salmon, Greek yogurt, tofu
-- Carbs: Rice, bread, oats, pasta, sweet potato
-- Vegetables: Broccoli, spinach, tomato, carrot
+The app comes with common ingredients including:
+- Proteins: Chicken breast, eggs, Greek yogurt
+- Carbs: Rice, bread, oats, pasta
+- Vegetables: Spinach, tomato, carrot
 - Fruits: Banana, apple, blueberries
-- Fats & Nuts: Almonds, peanut butter, olive oil, avocado
-- Dairy: Milk, cheddar cheese
+- Fats & Nuts: Almonds, Avocado, Walnuts, Oil
+- Dairy: Milk, Cheese
 
 ## License
 
